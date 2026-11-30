@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fumiのLINEスタンプ図鑑 | Synapse Creations</title>
+<meta name="description" content="手描きのポト、水彩の白猫まる吉と黒猫ひげ吉、ゴシックな猫耳少年まで。fumiがつくったLINEスタンプ全46セットを、キャラクターやシーンから探せる図鑑ページ。">
+<meta property="og:title" content="fumiのLINEスタンプ図鑑">
+<meta property="og:description" content="ポト、まる吉とひげ吉、ノクト、ツギハギゴースト…。fumiのLINEスタンプ全46セットをまとめて紹介。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://stickershop.line-scdn.net/stickershop/v1/product/38213040/LINEStorePC/main.png?v=1">
+<link rel="icon" type="image/x-icon" href="https://raw.githubusercontent.com/fumifum1/main/main/jpg/ico.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Synapse Creations の Pop Bubble デザイン（main/pop.css と同じ色・質感）をこのページ単体で持たせています */
+:root{--bg:#fdf6ff;--ink:#1b1530;--mute:#6f6787;--pink:#ff7ac6;--lilac:#a98bff;--mint:#6ee7c8;--lemon:#ffe066;--sky:#7cc8ff;--line:#06c755}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.en{font-family:'Unbounded',sans-serif}
+
+/* 背景のパステルのモヤ */
+.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.blobs div{position:absolute;inset:-12vmax;filter:blur(80px);opacity:.6}
+.blobs i{position:absolute;border-radius:50%;animation:var(--p) var(--d) ease-in-out infinite}
+.blobs i:nth-child(1){width:48vmax;height:48vmax;background:var(--pink);left:4%;top:4%;--p:d1;--d:48s}
+.blobs i:nth-child(2){width:42vmax;height:42vmax;background:var(--lilac);left:58%;top:12%;--p:d2;--d:62s}
+.blobs i:nth-child(3){width:40vmax;height:40vmax;background:var(--mint);left:22%;top:58%;--p:d3;--d:55s}
+.blobs i:nth-child(4){width:28vmax;height:28vmax;background:var(--lemon);left:64%;top:62%;--p:d1;--d:44s}
+@keyframes d1{50%{transform:translate(14vw,24vh) scale(1.1)}}
+@keyframes d2{50%{transform:translate(-18vw,30vh) scale(.92)}}
+@keyframes d3{50%{transform:translate(16vw,-24vh) scale(1.08)}}
+
+/* ぷにっと */
+.puni{transition:transform .16s cubic-bezier(.3,1.6,.5,1),box-shadow .16s,background .25s}
+.puni.pressed{transform:translate(3px,3px) scale(1.04,.92);box-shadow:1px 1px 0 var(--ink)!important}
+.puni.jelly{animation:jelly .65s cubic-bezier(.3,1.4,.5,1)}
+@keyframes jelly{0%{transform:scale(1.05,.9)}30%{transform:scale(.94,1.08)}50%{transform:scale(1.04,.96)}70%{transform:scale(.98,1.02)}100%{transform:scale(1)}}
+
+/* ナビ */
+nav{position:sticky;top:16px;z-index:20;margin:16px auto 0;width:min(1100px,calc(100% - 32px));display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 10px 10px 22px;background:rgba(255,255,255,.75);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;box-shadow:0 10px 30px -14px rgba(80,40,120,.35)}
+nav .logo{font-family:'Unbounded';font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px}
+nav .logo img{width:28px;height:28px;border-radius:50%}
+nav .logo span{color:var(--pink)}
+nav ul{display:flex;gap:4px;list-style:none}
+nav ul a{display:block;padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;transition:background .25s,rotate .25s}
+nav ul a:hover{background:var(--lemon);rotate:-3deg}
+nav .buy{padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;white-space:nowrap}
+
+/* ボタン共通 */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:900;font-size:15px;cursor:pointer}
+.btn b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;transition:transform .35s cubic-bezier(.3,2,.5,1)}
+.btn.line{background:var(--line);color:#fff}
+.btn.line b{background:#fff;color:var(--line)}
+@media (hover:hover){.btn:hover{background:var(--lemon)}.btn.line:hover{background:#05b04b}.btn:hover b{transform:rotate(-45deg) scale(1.1)}}
+
+/* ヒーロー */
+.hero{position:relative;text-align:center;padding:84px 16px 70px;max-width:1100px;margin:0 auto}
+.crumb{display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 8px;border-radius:999px;font-weight:700;font-size:14px;border:2px solid var(--ink);background:#fff;box-shadow:3px 3px 0 var(--ink)}
+.crumb b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px}
+.eyebrow{display:inline-block;margin-top:28px;padding:6px 16px;border-radius:999px;background:var(--line);color:#fff;font-weight:900;font-size:13px;border:2px solid var(--ink);rotate:-2deg}
+.hero h1{font-family:'Unbounded';font-weight:800;font-size:clamp(52px,13vw,148px);line-height:1;letter-spacing:-.05em;margin:18px 0 6px}
+.hero h1 .ch{display:inline-block;transition:transform .5s cubic-bezier(.3,2,.5,1),color .3s}
+.hero h1 .ch:hover,.hero h1 .ch.pop{transform:translateY(-.16em) scale(1.12) rotate(-6deg);color:var(--pink)}
+.hero h1 .ch:nth-child(3n):hover,.hero h1 .ch:nth-child(3n).pop{color:var(--lilac)}
+.hero h1 .ch:nth-child(3n+1):hover,.hero h1 .ch:nth-child(3n+1).pop{color:#18b991}
+.hero .jp{font-size:clamp(22px,3.4vw,34px);font-weight:900;letter-spacing:.02em}
+.hero .lead{max-width:560px;margin:16px auto 0;color:var(--mute);font-weight:700;line-height:1.9}
+.stat{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.stat span{padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:var(--c,#fff)}
+.stat span b{font-family:'Unbounded';font-weight:800}
+.stat span:nth-child(1){rotate:-3deg}.stat span:nth-child(2){rotate:2deg}.stat span:nth-child(3){rotate:-1deg}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+/* 周りをふわふわ漂うスタンプ */
+.float{position:absolute;width:clamp(70px,10vw,124px);aspect-ratio:1;padding:6px;border-radius:26px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);animation:bob 4s ease-in-out infinite;cursor:pointer;z-index:1}
+.float img{width:100%;height:100%;object-fit:contain}
+.float:nth-of-type(odd){animation-duration:5s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(calc(var(--r,0deg) * -1))}}
+.float.boing{animation:boing .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes boing{30%{transform:scale(1.25) rotate(-12deg)}60%{transform:scale(.9)}}
+
+.marq{background:var(--ink);color:#fff;transform:rotate(-2deg);margin:0 -20px;padding:16px 0;overflow:hidden;white-space:nowrap;font-family:'Unbounded';font-weight:800;font-size:clamp(18px,2.4vw,28px)}
+.marq div{display:inline-block;animation:mq 26s linear infinite}
+.marq span{color:var(--lemon)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+section{padding:100px 0 0}
+.sh{margin-bottom:30px}
+.sh small{display:inline-block;font-family:'Unbounded';font-weight:600;font-size:12px;letter-spacing:.08em;padding:4px 12px;border:2px solid var(--ink);border-radius:999px;background:var(--c,var(--lemon));margin-bottom:12px}
+.sh h2{font-size:clamp(28px,4.6vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1.25}
+.sh p{color:var(--mute);font-weight:700;margin-top:10px;line-height:1.8}
+
+/* キャラクター紹介 */
+.chars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.char{position:relative;padding:22px 20px 22px;border-radius:32px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);background:var(--bgc,#fff);display:flex;flex-direction:column}
+.char .face{width:140px;height:140px;margin:0 auto 8px;border-radius:50%;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:10px;animation:bob 3.4s ease-in-out infinite}
+.char:nth-child(2n) .face{animation-delay:-1.2s}.char:nth-child(3n) .face{animation-delay:-2.1s}
+.char .face img{width:100%;height:100%;object-fit:contain}
+.char .kind{position:absolute;left:16px;top:16px;padding:4px 10px;border-radius:999px;border:2px solid var(--ink);background:#fff;font-size:11px;font-weight:900}
+.char h3{font-size:22px;font-weight:900;text-align:center;margin-top:10px}
+.char .who{text-align:center;font-size:13px;font-weight:700;color:var(--mute);margin-top:2px}
+.char p{font-size:14px;line-height:1.85;color:#4d4566;font-weight:500;margin:12px 0 16px}
+.char .acts{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.char .acts a,.char .acts button{flex:1;min-width:120px;text-align:center;padding:10px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff;font-weight:900;font-size:13px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.char .acts .solid{background:var(--ink);color:#fff}
+@media (hover:hover){.char .acts a:hover,.char .acts button:hover{background:var(--lemon);color:var(--ink)}}
+
+/* トークで試し送り */
+.try{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:40px;align-items:center;padding:30px;border-radius:40px;background:linear-gradient(135deg,var(--mint),var(--sky));border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.phone{border-radius:36px;background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);overflow:hidden}
+.phone .bar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:2px solid var(--ink);font-weight:900;font-size:14px;background:#fff}
+.phone .bar i{width:30px;height:30px;border-radius:50%;background:var(--lemon) center/cover;border:2px solid var(--ink);flex:none}
+.chat{height:340px;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:12px;background:#9bb6d8;scroll-behavior:smooth}
+.msg{display:flex;gap:6px;align-items:flex-end;max-width:85%;animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+.msg.me{align-self:flex-end;flex-direction:row-reverse}
+.msg .tx{padding:9px 13px;border-radius:18px;background:#fff;font-size:14px;font-weight:700;line-height:1.5}
+.msg.me .tx{background:#8de055}
+.msg img{width:116px;height:116px;object-fit:contain}
+.msg time{font-size:10px;color:#3b4a63;font-weight:700;white-space:nowrap}
+@keyframes pop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}
+.palette{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:10px;border-top:2px solid var(--ink);background:#f6f4fb}
+.palette button{all:unset;cursor:pointer;aspect-ratio:1;border-radius:14px;padding:3px;background:#fff;border:2px solid transparent;transition:transform .16s cubic-bezier(.3,1.6,.5,1),border-color .2s}
+.palette button:hover{border-color:var(--ink)}
+.palette button:active{transform:scale(1.15,.85)}
+.palette img{width:100%;height:100%;object-fit:contain}
+.try h2{font-size:clamp(26px,3.8vw,40px);font-weight:900;line-height:1.3}
+.try p{font-weight:700;line-height:1.9;margin-top:12px;color:#22324a}
+.try .now{margin-top:22px;display:flex;align-items:center;gap:14px;padding:14px;border-radius:24px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.try .now[hidden]{display:none}
+.try .now img{width:72px;height:72px;object-fit:contain;flex:none}
+.try .now small{display:block;font-size:12px;font-weight:700;color:var(--mute)}
+.try .now b{display:block;font-size:15px;line-height:1.4}
+.try .now a{margin-left:auto;flex:none;padding:9px 14px;border-radius:999px;background:var(--line);color:#fff;font-weight:900;font-size:13px;border:2px solid var(--ink)}
+
+/* 図鑑（一覧） */
+.filters{display:flex;flex-direction:column;gap:12px;margin-bottom:26px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>span{font-size:12px;font-weight:900;color:var(--mute);margin-right:4px;min-width:5.5em}
+.chip{all:unset;cursor:pointer;padding:8px 14px;border-radius:999px;border:2px solid var(--ink);background:#fff;font-weight:900;font-size:13px;box-shadow:2px 2px 0 var(--ink);transition:transform .16s cubic-bezier(.3,1.6,.5,1),background .2s}
+.chip i{font-style:normal;font-family:'Unbounded';font-size:11px;margin-left:6px;opacity:.6}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chip:active{transform:scale(1.08,.9)}
+@media (hover:hover){.chip[aria-pressed="false"]:hover{background:var(--lemon)}}
+.count{font-weight:900;font-size:14px;margin-bottom:14px}
+.count b{font-family:'Unbounded';font-size:20px;color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.set{all:unset;cursor:pointer;position:relative;display:flex;flex-direction:column;padding:10px 10px 14px;border-radius:26px;background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .16s cubic-bezier(.3,1.6,.5,1),box-shadow .16s}
+.set:nth-child(4n+1){background:#ffe3f3}.set:nth-child(4n+2){background:#e4fbf4}.set:nth-child(4n+3){background:#fff6cf}.set:nth-child(4n+4){background:#e9e2ff}
+.set:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (hover:hover){.set:hover{animation:jelly .65s cubic-bezier(.3,1.4,.5,1)}.set:hover .thumb .peek{opacity:1}}
+.set.pressed{transform:translate(3px,3px) scale(1.03,.94);box-shadow:2px 2px 0 var(--ink)}
+.thumb{position:relative;aspect-ratio:1;border-radius:18px;background:#fff;border:2px solid var(--ink);overflow:hidden}
+.thumb>img{width:100%;height:100%;object-fit:contain;padding:8px}
+.thumb .peek{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:6px;background:#fff;opacity:0;transition:opacity .25s}
+.thumb .peek img{width:100%;height:100%;object-fit:contain}
+.set .tag{position:absolute;left:18px;top:18px;padding:3px 9px;border-radius:999px;border:2px solid var(--ink);background:var(--tc,#fff);font-size:10px;font-weight:900;z-index:1}
+.set .new{position:absolute;right:12px;top:12px;padding:4px 8px;border-radius:10px;background:var(--pink);color:#fff;border:2px solid var(--ink);font-family:'Unbounded';font-size:10px;font-weight:800;rotate:10deg;z-index:1;animation:wob 2.6s ease-in-out infinite}
+@keyframes wob{50%{rotate:-4deg;transform:scale(1.08)}}
+.set h3{font-size:14px;font-weight:900;line-height:1.45;margin:10px 4px 6px}
+.set .meta{margin:auto 4px 0;display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--mute)}
+.set .meta b{font-family:'Unbounded';color:var(--ink)}
+.empty{grid-column:1/-1;text-align:center;padding:40px;font-weight:900;color:var(--mute)}
+
+/* 詳細ダイアログ */
+dialog{margin:auto;width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:2px solid var(--ink);border-radius:34px;box-shadow:8px 8px 0 var(--ink);background:#fff;color:var(--ink);padding:0;overflow:auto}
+dialog::backdrop{background:rgba(27,21,48,.45);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .4s cubic-bezier(.3,1.5,.5,1)}
+.dl{display:grid;grid-template-columns:200px 1fr;gap:22px;padding:24px}
+.dl .main{aspect-ratio:1;border-radius:24px;border:2px solid var(--ink);background:#fff6cf;padding:10px}
+.dl .main img{width:100%;height:100%;object-fit:contain}
+.dl .tag{display:inline-block;padding:3px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--tc,#fff);font-size:11px;font-weight:900}
+.dl h3{font-size:clamp(20px,3vw,26px);font-weight:900;line-height:1.35;margin:10px 0 8px}
+.dl p{font-size:14px;line-height:1.9;color:#4d4566;font-weight:500}
+.dl .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.dl .meta span{padding:5px 12px;border-radius:999px;background:#f3eefe;font-weight:900;font-size:13px}
+.prev{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px;border-radius:24px;background:#f6f4fb;border:2px dashed #cfc5ea}
+.prev img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:14px;background:#fff;padding:4px;transition:transform .3s cubic-bezier(.3,2,.5,1)}
+.prev img:hover{transform:scale(1.12) rotate(-4deg)}
+.prev small{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--mute);text-align:center}
+.dl .acts{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.x{position:sticky;top:12px;float:right;margin:12px 12px -56px 0;z-index:2;width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:18px;font-weight:900;cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+
+/* 買い方 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{position:relative;padding:28px 22px 24px;border-radius:30px;background:#fff;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:22px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sc);border:2px solid var(--ink);font-family:'Unbounded';font-weight:800}
+.step:nth-child(1){--sc:var(--pink)}.step:nth-child(2){--sc:var(--lemon)}.step:nth-child(3){--sc:var(--mint)}
+.step h3{font-size:18px;font-weight:900;margin:8px 0 8px}
+.step p{font-size:14px;line-height:1.85;color:#4d4566;font-weight:500}
+
+/* 最後のお誘い */
+.final{margin-top:100px;text-align:center;padding:56px 20px;border-radius:44px;background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.final h2{font-family:'Unbounded';font-weight:800;font-size:clamp(30px,6vw,64px);letter-spacing:-.04em;line-height:1.05}
+.final p{margin:16px auto 26px;max-width:520px;font-weight:700;line-height:1.9;opacity:.85}
+.final .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final .btn{color:var(--ink)}.final .btn.line{color:#fff}
+.final .rain{position:absolute;inset:0;pointer-events:none;opacity:.22}
+.final .rain img{position:absolute;width:70px;height:70px;object-fit:contain}
+
+footer{text-align:center;padding:70px 16px 70px}
+.fnav{display:flex;gap:6px 18px;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:14px}
+.fnav a{border-bottom:2px solid var(--pink)}
+.credit{margin-top:18px;color:var(--mute);font-size:12px;line-height:1.8}
+
+.bub{position:fixed;border-radius:50%;pointer-events:none;z-index:60;border:2px solid var(--ink);animation:up 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{0%{transform:translate(-50%,-50%) scale(0)}20%{transform:translate(-50%,-50%) scale(1)}90%{opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% - 160px)) scale(1.2);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+@media (max-width:1180px){.float.hide-sp{display:none}}
+@media (max-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}.chars{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){
+  nav ul{display:none}
+  .try{grid-template-columns:1fr;padding:20px}
+  .try .txt{order:-1}
+  .chat{height:250px}
+  .steps{grid-template-columns:1fr;gap:30px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+    .hero{padding-top:60px}
+  .float{width:64px;border-radius:18px;padding:4px}
+}
+@media (max-width:600px){
+  .chars{grid-template-columns:1fr}
+  .dl{grid-template-columns:1fr;padding:18px}
+  .dl .main{width:160px;margin:0 auto}
+  .prev{grid-template-columns:repeat(4,1fr);gap:6px;padding:10px}
+  .palette{grid-template-columns:repeat(6,1fr);gap:4px}
+  .row>span{min-width:100%}
+  .set h3{font-size:13px}
+  #floats .float:nth-child(n+3){display:none}
+}
+</style>
+</head>
+<body>
+<div class="blobs"><div><i></i><i></i><i></i><i></i></div></div>
+
+<nav>
+  <a class="logo" href="https://fumifum1.github.io/main/index.html"><img src="https://raw.githubusercontent.com/fumifum1/main/main/jpg/ico.ico" alt="">Synapse<span>✦</span></a>
+  <ul><li><a href="#chars">キャラクター</a></li><li><a href="#try">試し送り</a></li><li><a href="#zukan">図鑑</a></li><li><a href="#how">買い方</a></li></ul>
+  <a class="buy puni" href="https://store.line.me/stickershop/author/5923945/ja" target="_blank" rel="noopener">LINE STORE ↗</a>
+</nav>
+
+<header class="hero">
+  <a class="crumb puni" href="https://fumifum1.github.io/main/blog.html"><b>←</b>Blog</a><br>
+  <span class="eyebrow">LINE STICKERS by fumi</span>
+  <h1 data-split>Stickers</h1>
+  <p class="jp">fumiのLINEスタンプ図鑑</p>
+  <p class="lead">手描きのゆるい「ポト」、水彩の白猫まる吉と黒猫ひげ吉、ゴシックな猫耳少年まで。毎日のトークがちょっとやさしくなるスタンプを、ぜんぶここにまとめました。</p>
+  <div class="stat"><span style="--c:var(--lemon)">🗂 <b id="nSets">46</b> セット</span><span style="--c:var(--mint)">💬 <b id="nStk">1,600</b>+ 種類</span><span style="--c:var(--pink)">🪙 各 <b>¥190</b></span></div>
+  <div class="cta">
+    <a class="btn puni" href="#zukan"><b>↓</b>スタンプを探す</a>
+    <a class="btn line puni" href="https://store.line.me/stickershop/author/5923945/ja" target="_blank" rel="noopener"><b>↗</b>LINE STOREで見る</a>
+  </div>
+  <div id="floats"></div>
+</header>
+
+<div class="marq" aria-hidden="true"><div>LINE STICKERS <span>✦</span> ポト <span>✦</span> まる吉 <span>✦</span> ひげ吉 <span>✦</span> ノクト <span>✦</span> ツギハギゴースト <span>✦</span> SPRAY ART <span>✦</span> LINE STICKERS <span>✦</span> ポト <span>✦</span> まる吉 <span>✦</span> ひげ吉 <span>✦</span> ノクト <span>✦</span> ツギハギゴースト <span>✦</span> SPRAY ART <span>✦</span> &nbsp;</div></div>
+
+<main class="wrap">
+
+  <section id="chars">
+    <div class="sh"><small class="en">CHARACTERS</small><h2>なかまたちを紹介します</h2><p>気になる子をタップすると、その子のスタンプだけを図鑑で絞り込めます。</p></div>
+    <div class="chars" id="charList"></div>
+  </section>
+
+  <section id="try">
+    <div class="try">
+      <div class="phone">
+        <div class="bar"><i id="friendIcon"></i>ともだち</div>
+        <div class="chat" id="chat" aria-live="polite">
+          <div class="msg"><div class="tx">ねえ、今日なに食べる？</div><time>18:02</time></div>
+        </div>
+        <div class="palette" id="palette" aria-label="送るスタンプを選ぶ"></div>
+      </div>
+      <div class="txt">
+        <div class="sh" style="margin:0"><small class="en" style="--c:#fff">TRY IT</small></div>
+        <h2>トークで<br>試し送りしてみる</h2>
+        <p>下のスタンプをタップすると、トーク画面に送れます。ともだちからも返事が来るかも。実際の使い心地を、買う前にちょっとだけ。</p>
+        <div class="now" id="now" hidden><img alt=""><div><small>いま送ったスタンプ</small><b></b></div><a target="_blank" rel="noopener">見る ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="zukan">
+    <div class="sh"><small class="en" style="--c:var(--sky)">ZUKAN</small><h2>スタンプ図鑑</h2><p>キャラクターや使いたいシーンで絞り込めます。カードをタップすると中身をのぞけます。</p></div>
+    <div class="filters">
+      <div class="row" id="fSeries"><span>キャラクター</span></div>
+      <div class="row" id="fScene"><span>シーン</span></div>
+    </div>
+    <p class="count"><b id="hit">46</b> セット見つかりました</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="how">
+    <div class="sh"><small class="en" style="--c:var(--mint)">HOW TO GET</small><h2>スタンプの買い方</h2></div>
+    <div class="steps">
+      <div class="step"><h3>LINE STOREをひらく</h3><p>図鑑のカードから「LINE STOREで見る」をタップ。スマホならLINEアプリでそのまま開けます。</p></div>
+      <div class="step"><h3>購入する</h3><p>LINE STOREでは1セット190円。LINEアプリ内のスタンプショップでは、LINEコインでも購入できます。</p></div>
+      <div class="step"><h3>トークで使う</h3><p>ダウンロードしたら、トークのスタンプ一覧に追加されます。大切な人に、さっそく送ってみてください。</p></div>
+    </div>
+
+    <div class="final">
+      <div class="rain" id="rain"></div>
+      <h2>Send a little<br>smile today!</h2>
+      <p>「ありがとう」も「今から帰ります」も、スタンプひとつで少しやわらかく。お気に入りの子が見つかりますように。</p>
+      <div class="cta">
+        <a class="btn line puni" href="https://store.line.me/stickershop/author/5923945/ja" target="_blank" rel="noopener"><b>↗</b>fumiのスタンプ一覧（LINE STORE）</a>
+        <a class="btn puni" href="#zukan"><b>↑</b>図鑑にもどる</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fnav"><a href="https://fumifum1.github.io/main/index.html">Top</a><a href="https://fumifum1.github.io/main/blog.html">Blog</a><a href="tsugihagi_ghost.html">ツギハギゴースト</a><a href="gothic-fantasy-boy.html">ノクト</a><a href="s_log.html">Spray Art</a></div>
+  <p class="credit">掲載のスタンプはすべて fumi の作品です。価格は LINE STORE での表示価格です。<br>© 2025 Synapse Creations</p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <button class="x puni" id="dlgX" aria-label="閉じる">✕</button>
+  <div class="dl">
+    <div class="main"><img id="dlgImg" alt=""></div>
+    <div>
+      <span class="tag" id="dlgTag"></span>
+      <h3 id="dlgTitle"></h3>
+      <p id="dlgDesc"></p>
+      <div class="meta" id="dlgMeta"></div>
+    </div>
+    <div class="prev" id="dlgPrev"></div>
+    <div class="acts"><a class="btn puni" id="dlgApp" target="_blank" rel="noopener"><b>📱</b>LINEアプリで開く</a><a class="btn line puni" id="dlgBuy" target="_blank" rel="noopener"><b>↗</b>LINE STOREで見る</a></div>
+  </div>
+</dialog>
+
+<script>
+// ---- スタンプのデータ（LINE STORE の各商品ページから取得。n はスタンプの数、s はプレビュー用スタンプID） ----
+const SETS = [
+  {"id":"38338122","title":"ポトのいつも使うひとこと","desc":"「笑」「OK！」「ありがとう」「今から帰ります」など、手描きのポトのスタンプから、いつも使うひとことを選んだ40個。あいさつやお返事、気づかいに。","n":40,"series":"poto","s":[940609913,940609914,940609915,940609916,940609917,940609918,940609919,940609920]},
+  {"id":"38334806","title":"ポトのクリスマスと冬のひとこと","desc":"手描きのポトと過ごすクリスマス。赤いサンタ帽でメリクリ！冬の気づかい、年末のお礼、お返事まで、家族や友だちに送れる40個。","n":40,"series":"poto","s":[940523569,940523570,940523571,940523572,940523573,940523574,940523575,940523576]},
+  {"id":"38273510","title":"ポトのよく使うひとこと 冬・年末年始","desc":"「おはよう」「了解です」など毎日の定番に、「メリークリスマス」「よいお年を」「あけましておめでとう」も入った40個。手描きのポトがゆるっと届けます。","n":40,"series":"poto","s":[938935705,938935706,938935707,938935708,938935709,938935710,938935711,938935712]},
+  {"id":"38255123","title":"ポトの毎日つかえるひとこと","desc":"「ポトポト……」が口癖のポトは冒険と白玉が大好き。「ありがとう」「おつかれさま」「おやすみ」など、あいさつやお返事に。手描きのポトが毎日の気持ちを届ける40個。","n":40,"series":"poto","s":[938461289,938461290,938461291,938461292,938461293,938461294,938461295,938461296]},
+  {"id":"38255115","title":"ポトの今夜なに食べる？","desc":"冒険と丸い食べ物が大好きなポトと今日のごはん相談。「牛乳お願い」「先に食べてね」など、献立から買い物、片付けまで。家族やふたり暮らしに使える40個です。","n":40,"series":"poto","s":[938461081,938461082,938461083,938461084,938461085,938461086,938461087,938461088]},
+  {"id":"38255103","title":"ポトの今から帰ります","desc":"うれしい日も、くたくたの日も、ポトが「今から帰ります」。急ぎ足や小さなつぶやきなど、40通りの気持ちで帰宅をお知らせ。家族や大切な人との毎日の連絡に。","n":40,"series":"poto","s":[938460649,938460650,938460651,938460652,938460653,938460654,938460655,938460656]},
+  {"id":"38207433","title":"まる吉の丁寧なひとこと","desc":"丁寧なお礼から仕事の確認まで、まる吉が短いひと言でお返事します。","n":40,"series":"neko","s":[937242545,937242546,937242547,937242548,937242549,937242550,937242551,937242552]},
+  {"id":"38209521","title":"白猫まる吉のやさしいお礼","desc":"「ありがとうございます」と丁寧に。「大丈夫だよ」とやわらかく。家族にも、お世話になった人にも送りやすい、まる吉の気づかいです。","n":40,"series":"neko","s":[937303849,937303850,937303851,937303852,937303853,937303854,937303855,937303856]},
+  {"id":"38208445","title":"ひげ吉の朝夜ルーティン","desc":"朝の伸びから夜のうとうとまで、ひげ吉と交わす一日のあいさつ。","n":40,"series":"neko","s":[937271073,937271074,937271075,937271076,937271077,937271078,937271079,937271080]},
+  {"id":"38214325","title":"ひげ吉の聞き上手な返事","desc":"話したい日にはひげ吉が聞き役に。相談や相づちに使える水彩の黒猫です。","n":40,"series":"neko","s":[937420865,937420866,937420867,937420868,937420869,937420870,937420871,937420872]},
+  {"id":"38214323","title":"まる吉とひげ吉の仲直り","desc":"ごめんねから、また遊ぼうまで。二匹の猫が言いにくい気持ちを届けます。","n":40,"series":"neko","s":[937420825,937420826,937420827,937420828,937420829,937420830,937420831,937420832]},
+  {"id":"38214319","title":"黒猫ひげ吉の家族連絡便","desc":"「何時にする？」「今から帰るよ」。待ち合わせから晩ごはんの相談まで、家族と交わす短い連絡をひげ吉が引き受けます。","n":40,"series":"neko","s":[937420697,937420698,937420699,937420700,937420701,937420702,937420703,937420704]},
+  {"id":"38214315","title":"黒猫ひげ吉、たまにはシャーッ","desc":"「そばにいるよ」と寄り添う日も、「今はそっとして」と耳を伏せる日も。ひげ吉のやさしさと本音が同居した、表情豊かな40枚です。","n":40,"series":"neko","s":[937420561,937420562,937420563,937420564,937420565,937420566,937420567,937420568]},
+  {"id":"38214314","title":"黒猫ひげ吉の朝からおやすみまで","desc":"二度寝したい朝も、しゃんと返事をしたいときも。顎に白丸のある黒猫ひげ吉が、挨拶と相づちで毎日の会話に加わります。","n":40,"series":"neko","s":[937420521,937420522,937420523,937420524,937420525,937420526,937420527,937420528]},
+  {"id":"38213567","title":"白猫まる吉と野ネズミの待ち合わせ","desc":"「今どこ？」「ここだよ」。ちょこちょこ走る野ネズミと、のんびり白猫まる吉。歩幅の違うふたりが、お出かけ前後の連絡をお手伝い。","n":40,"series":"neko","s":[937400321,937400322,937400323,937400324,937400325,937400326,937400327,937400328]},
+  {"id":"38213523","title":"白猫まる吉と蝶々のごあいさつ","desc":"ひらひら飛ぶ蝶を目で追って、ひと休み。「おはよう」から「いい夢を」まで、まる吉と蝶々が毎日の挨拶に遊びに来ます。","n":40,"series":"neko","s":[937399001,937399002,937399003,937399004,937399005,937399006,937399007,937399008]},
+  {"id":"38213040","title":"まる吉とひげ吉のにゃんでも返事","desc":"「了解にゃ」「助かったにゃ」「おやすみにゃ」。白猫まる吉と黒猫ひげ吉が、朝から夜まで全部「にゃ」でお返事する40枚です。","n":40,"series":"neko","s":[937389129,937389130,937389131,937389132,937389133,937389134,937389135,937389136]},
+  {"id":"38213037","title":"まる吉とひげ吉の「そばにいるよ」","desc":"「話せる？」「聞いてるよ」。まる吉とひげ吉がそっと寄り添う姿に、気づかいの言葉をのせました。友だちや家族が気になる日に。","n":40,"series":"neko","s":[937389009,937389010,937389011,937389012,937389013,937389014,937389015,937389016]},
+  {"id":"38212143","title":"まる吉と蝶々の応援便","desc":"小さな蝶々を追うまる吉が、頑張る人にも休みたい人にもそっとエール。","n":40,"series":"neko","s":[937369153,937369154,937369155,937369156,937369157,937369158,937369159,937369160]},
+  {"id":"38210999","title":"白猫まる吉のツンデレ待ち合わせ","desc":"「今どこ？ ふとね」「もう着くの？」。本当は早く会いたいまる吉が、待ち合わせや帰宅の連絡にちょっと強がってお返事します。","n":40,"series":"neko","s":[937343185,937343186,937343187,937343188,937343189,937343190,937343191,937343192]},
+  {"id":"38210978","title":"白猫まる吉のツンデレ挨拶","desc":"「おかえり、遅い」。そっけないひとことにも、待っていた気持ちがちらり。朝の挨拶から寝る前の甘えまで、まる吉と過ごす一日です。","n":40,"series":"neko","s":[937342641,937342642,937342643,937342644,937342645,937342646,937342647,937342648]},
+  {"id":"38210977","title":"白猫まる吉、今日は店じまい","desc":"「電池切れ」「もうぺたんこ」。がんばれない日の本音は、ぽってり白猫まる吉におまかせ。まぶたの重さまで伝わる水彩スタンプです。","n":40,"series":"neko","s":[937342577,937342578,937342579,937342580,937342581,937342582,937342583,937342584]},
+  {"id":"38210288","title":"ひげ吉と蝶々の相づち","desc":"蝶々に夢中のひげ吉が、驚きや共感を短い相づちで伝えます。","n":40,"series":"neko","s":[937324433,937324434,937324435,937324436,937324437,937324438,937324439,937324440]},
+  {"id":"38210285","title":"ふたりのおしりでお見送り","desc":"いってらっしゃいも、また明日も。まる吉とひげ吉が後ろ姿で見送ります。","n":40,"series":"neko","s":[937324345,937324346,937324347,937324348,937324349,937324350,937324351,937324352]},
+  {"id":"38209992","title":"まる吉とひげ吉の待ち合わせ","desc":"今どこ？ もうすぐ着くよ。白猫と黒猫が待ち合わせの会話をつなぎます。","n":40,"series":"neko","s":[937316897,937316898,937316899,937316900,937316901,937316902,937316903,937316904]},
+  {"id":"38208949","title":"まる吉とひげ吉のふたりでご挨拶","desc":"白猫まる吉と黒猫ひげ吉が並んで「おはようございます」。丁寧な挨拶も家族へのおかえりも、仲良し二匹が一緒に届けます。","n":40,"series":"neko","s":[937288017,937288018,937288019,937288020,937288021,937288022,937288023,937288024]},
+  {"id":"38208934","title":"まる吉の家族ごはん便","desc":"ごはんどうする？ 家族を誘う時も帰る時間を伝える時も、まる吉と一緒。","n":40,"series":"neko","s":[937287705,937287706,937287707,937287708,937287709,937287710,937287711,937287712]},
+  {"id":"38208926","title":"白猫まる吉の「ありがと、小声で」","desc":"「お礼はすりすり」「うれしい、内緒ね」。素直に言うのが照れくさい日も、まる吉が感謝と好きをそっと届けます。","n":40,"series":"neko","s":[937287409,937287410,937287411,937287412,937287413,937287414,937287415,937287416]},
+  {"id":"38208925","title":"白猫まる吉の小さな冒険","desc":"トンボを見上げて、カエルとひと息。「あと一歩」「どんまい」など、まる吉と小さな生きものが、挑戦する日も休みたい日も応援します。","n":40,"series":"neko","s":[937287369,937287370,937287371,937287372,937287373,937287374,937287375,937287376]},
+  {"id":"38208924","title":"ひげ吉のおしりで帰宅報告","desc":"今から帰るよ。ひげ吉のまんまるなおしりが、家族に帰り道を知らせます。","n":40,"series":"neko","s":[937287329,937287330,937287331,937287332,937287333,937287334,937287335,937287336]},
+  {"id":"38208911","title":"白猫まる吉のおしりでお返事","desc":"ありがとうは、しっぽをふりっ。いってきますは、おしりだけ。水彩の白猫まる吉が、後ろ姿で挨拶も待ち合わせもお返事します。","n":40,"series":"neko","s":[937286969,937286970,937286971,937286972,937286973,937286974,937286975,937286976]},
+  {"id":"38208438","title":"白猫まる吉の、まあるい毎日","desc":"おはようからおやすみまで、ころんと丸いまる吉がおともします。「了解です」も「おつかれさま」も、短い前足をそろえてお返事。","n":40,"series":"neko","s":[937270889,937270890,937270891,937270892,937270893,937270894,937270895,937270896]},
+  {"id":"38208427","title":"白猫まる吉の「今向かうね」","desc":"「今出たよ」「ここにいるよ」。家族との待ち合わせに、まる吉が今の様子をひとことお届け。急いでいても、返事はのんびり顔です。","n":40,"series":"neko","s":[937270665,937270666,937270667,937270668,937270669,937270670,937270671,937270672]},
+  {"id":"35764232","title":"ゴシック猫耳少年の日常スタンプ","desc":"銀髪のゴシック猫耳少年が、挨拶・応援・お礼・謝罪など日常会話で使える40種類の表情を届けます。","n":40,"series":"story","s":[881122449,881122450,881122451,881122452,881122453,881122454,881122455,881122456]},
+  {"id":"35908151","title":"ツギハギゴーストの日常スタンプ","desc":"壊れた心を抱えた、やさしい幽霊「ツギハギゴースト」の日常で使いやすいスタンプです。","n":40,"series":"story","s":[883938585,883938586,883938587,883938588,883938589,883938590,883938591,883938592]},
+  {"id":"34646835","title":"グラフィティアート風-“イイね”スタンプ","desc":"グラフィティ風スプレーアート文字-全て“イイね”という意味が込められたスタンプ。LINEスタンプメーカーで作成。","n":8,"series":"art","s":[857450665,857450666,857450667,857450668,857450669,857450670,857450671,857450672]},
+  {"id":"34433776","title":"スプレーアート文字-よく使う言葉","desc":"グラフィティ風スプレーアート文字-よく使う言葉を集めたスタンプ。LINEスタンプメーカーで作成。","n":40,"series":"art","s":[852920009,852920010,852920011,852920012,852920013,852920014,852920015,852920016]},
+  {"id":"34349492","title":"モノクロゴシックファンタジー系ちびキャラ","desc":"モノクロのゴシックファンタジー系のちびキャラの吹き出しスタンプ。LINEスタンプメーカーでつくったスタンプです。","n":40,"series":"story","s":[851312641,851312642,851312643,851312644,851312645,851312646,851312647,851312648]},
+  {"id":"34204255","title":"スプレーアート-全部“イイね”という英語","desc":"グラフィティ風スプレーアート文字-全て“イイね”という意味が込められたスタンプ。LINEスタンプメーカーで作成。","n":40,"series":"art","s":[847836809,847836810,847836811,847836812,847836813,847836814,847836815,847836816]},
+  {"id":"34191917","title":"\"ありがとう\"筆文字-両親へ感謝","desc":"父・母の日等に使える感謝のスタンプです。LINEスタンプメーカーでつくったスタンプです。","n":8,"series":"art","s":[847507905,847507906,847507907,847507908,847507909,847507910,847507911,847507912]},
+  {"id":"34039893","title":"RPG風吹き出しキャラクタースタンプ","desc":"LINEスタンプメーカーでつくったスタンプです。","n":40,"series":"story","s":[843960137,843960138,843960139,843960140,843960141,843960142,843960143,843960144]},
+  {"id":"34001535","title":"メガネOL嬢-ドットスタンプ","desc":"LINEスタンプメーカーでつくったスタンプです。","n":40,"series":"mini","s":[843113625,843113626,843113627,843113628,843113629,843113630,843113631,843113632]},
+  {"id":"33985365","title":"キノ小人1-きのこ&小人","desc":"LINEスタンプメーカーでつくったスタンプです。","n":24,"series":"mini","s":[842747281,842747282,842747283,842747284,842747285,842747286,842747287,842747288]},
+  {"id":"33976317","title":"キノ小人02-きのこ&小人","desc":"LINEスタンプメーカーでつくったスタンプです。","n":16,"series":"mini","s":[842567025,842567026,842567027,842567028,842567029,842567030,842567031,842567032]},
+  {"id":"32812537","title":"消しゴム君のスタンプ加工","desc":"LINEスタンプメーカーでつくったスタンプです。","n":8,"series":"mini","s":[815457553,815457554,815457555,815457556,815457557,815457558,815457559,815457560]},
+  {"id":"32812523","title":"消しゴム君スタンプ1","desc":"LINEスタンプメーカーでつくったスタンプです。","n":24,"series":"mini","s":[815457273,815457274,815457275,815457276,815457277,815457278,815457279,815457280]}
+];
+
+const SERIES = {
+  poto:  { label: 'ポト',           color: '#ffe066' },
+  neko:  { label: 'まる吉とひげ吉', color: '#ff9fd6' },
+  story: { label: 'ファンタジー',   color: '#c7b6ff' },
+  art:   { label: '文字アート',     color: '#7cc8ff' },
+  mini:  { label: 'ちいさな仲間',   color: '#6ee7c8' }
+};
+const SCENES = [
+  { label: '🏠 帰宅・待ち合わせ', re: /帰|待ち合わせ|今どこ|向かう|見送り|連絡/ },
+  { label: '🙏 ありがとう',       re: /ありがと|お礼|感謝/ },
+  { label: '☀️ あいさつ',         re: /挨拶|あいさつ|おはよう|ご挨拶|ルーティン/ },
+  { label: '🍚 ごはん',           re: /ごはん|食べ|献立/ },
+  { label: '📣 応援・気づかい',   re: /応援|エール|頑張|寄り添|そばに|聞き|気づか|大丈夫/ },
+  { label: '🎄 冬・年末年始',     re: /冬|クリスマス|年末|お年/ }
+];
+const CHARS = [
+  { key: 'poto', name: 'ポト', who: '手描きのゆるいやつ', face: 940609913, bg: '#fff6cf', kind: '6セット',
+    text: '口ぐせは「ポトポト……」。冒険と白玉みたいな丸い食べ物が大好き。ゆるい線で「笑」「了解」「今から帰ります」を届けます。冬・年末年始のセットも。' },
+  { key: 'neko', name: '白猫まる吉', who: 'ころんと丸い水彩の白猫', face: 'main:38208438', bg: '#ffe3f3', filter: /まる吉/, kind: '水彩',
+    text: 'ちょっぴりツンデレで、お礼は小声で。「おかえり、遅い」の中に、待っていた気持ちがちらり。丁寧な敬語のセットもあります。' },
+  { key: 'neko', name: '黒猫ひげ吉', who: '顎に白丸のある黒猫', face: 'main:38214314', bg: '#e9e2ff', filter: /ひげ吉/, kind: '水彩',
+    text: '聞き上手で、相づちが得意。でも今はそっとしてほしい日は「シャーッ」。まる吉とふたりで並ぶセットや、おしりで返事するセットも人気です。' },
+  { key: 'story', name: 'ノクト', who: 'ゴシックな猫耳の魔法使い', face: 'main:35764232', bg: '#e4fbf4', lp: 'gothic-fantasy-boy.html', id: 35764232, kind: '紹介記事あり',
+    text: '銀髪で黒猫耳のゴシック少年。挨拶・応援・お礼・謝罪まで、夜長に寄り添う40の表情。' },
+  { key: 'story', name: 'ツギハギゴースト', who: 'ぬいぐるみ生まれのやさしい幽霊', face: 'main:35908151', bg: '#fff6cf', lp: 'tsugihagi_ghost.html', id: 35908151, kind: '紹介記事あり',
+    text: '捨てられたぬいぐるみが幽霊に。誰かのやさしさに触れて、少しずつ元の姿に戻ろうとしています。' },
+  { key: 'art', name: 'Spray Art', who: 'グラフィティ風の文字スタンプ', face: 'main:34204255', bg: '#e4fbf4', lp: 's_log.html', kind: '紹介記事あり',
+    text: 'スプレーで描いたような英字アート。「YEAH」も「NICE」も、ぜんぶ“イイね”の意味。' }
+];
+
+const store = id => `https://store.line.me/stickershop/product/${id}/ja`;
+const app = id => `https://line.me/S/sticker/${id}`;
+const mainImg = id => `https://stickershop.line-scdn.net/stickershop/v1/product/${id}/LINEStorePC/main.png?v=1`;
+const stk = id => `https://stickershop.line-scdn.net/stickershop/v1/sticker/${id}/android/sticker.png?v=1`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = s => document.querySelector(s);
+const NEW_IDS = new Set(SETS.slice(0, 3).map(s => s.id)); // 一番新しい3セットに NEW を付ける
+
+// ---- しゃぼん玉（サイト共通の遊び） ----
+const cols = ['#ff7ac6', '#a98bff', '#6ee7c8', '#ffe066', '#7cc8ff'];
+function bubbles(x, y, n = 6) {
+  for (let i = 0; i < n; i++) {
+    const b = document.createElement('span'), s = 14 + Math.random() * 34;
+    b.className = 'bub';
+    Object.assign(b.style, { left: x + 'px', top: y + 'px', width: s + 'px', height: s + 'px', background: cols[i % cols.length], animationDelay: i * 45 + 'ms' });
+    b.style.setProperty('--dx', (Math.random() * 180 - 90) + 'px');
+    document.body.appendChild(b); setTimeout(() => b.remove(), 1700);
+  }
+}
+
+// ---- ヒーロー：数字と、まわりを漂うスタンプ ----
+$('#nSets').textContent = SETS.length;
+$('#nStk').textContent = SETS.reduce((a, s) => a + s.n, 0).toLocaleString();
+document.querySelectorAll('[data-split]').forEach(el => { el.innerHTML = [...el.textContent].map(c => `<span class="ch">${c}</span>`).join(''); });
+document.querySelectorAll('.ch').forEach(c => c.addEventListener('pointerdown', () => { c.classList.add('pop'); setTimeout(() => c.classList.remove('pop'), 450); }));
+const FLOATS = [
+  ['38338122', 0, 'left:2%;top:110px', -6], ['38213040', 1, 'right:2%;top:100px', 5], ['35908151', 0, 'left:6%;bottom:36px', 4],
+  ['38210978', 2, 'right:6%;bottom:30px', -4], ['34204255', 0, 'left:0;top:330px', 6, 1], ['38255115', 3, 'right:0;top:350px', -5, 1]
+];
+$('#floats').innerHTML = FLOATS.map(([id, k, pos, r, sp]) => {
+  const s = SETS.find(x => x.id === id);
+  return `<button class="float${sp ? ' hide-sp' : ''}" style="${pos};--r:${r}deg;animation-delay:${-k * .8}s" data-id="${id}" aria-label="${esc(s.title)}"><img src="${stk(s.s[k] || s.s[0])}" alt=""></button>`;
+}).join('');
+document.querySelectorAll('.float').forEach(f => f.addEventListener('click', e => {
+  e.stopPropagation(); bubbles(e.clientX, e.clientY, 7);
+  f.classList.remove('boing'); void f.offsetWidth; f.classList.add('boing');
+  setTimeout(() => openSet(f.dataset.id), 420);
+}));
+document.querySelectorAll('.float').forEach(f => f.addEventListener('animationend', e => { if (e.animationName === 'boing') f.classList.remove('boing'); }));
+
+// ---- キャラクター紹介 ----
+$('#charList').innerHTML = CHARS.map((c, i) => {
+  const face = String(c.face).startsWith('main:') ? mainImg(c.face.slice(5)) : stk(c.face);
+  const n = SETS.filter(s => s.series === c.key && (!c.filter || c.filter.test(s.title))).length;
+  const acts = c.lp
+    ? `<a class="solid puni" href="${c.lp}">紹介記事を読む →</a><button class="puni" data-char="${i}">図鑑で見る</button>`
+    : `<button class="solid puni" data-char="${i}">${n}セットを見る →</button>`;
+  return `<article class="char" style="--bgc:${c.bg}"><span class="kind">${esc(c.kind)}</span><div class="face"><img src="${face}" alt="${esc(c.name)}" loading="lazy"></div><h3>${esc(c.name)}</h3><p class="who">${esc(c.who)}</p><p>${esc(c.text)}</p><div class="acts">${acts}</div></article>`;
+}).join('');
+document.querySelectorAll('[data-char]').forEach(b => b.addEventListener('click', () => {
+  const c = CHARS[b.dataset.char];
+  state.series = c.key; state.scene = null; state.word = c.filter || null;
+  render(); $('#zukan').scrollIntoView({ behavior: 'smooth' });
+}));
+
+// ---- トークで試し送り ----
+const PICKS = [['38338122', 0], ['38213040', 0], ['38210978', 1], ['38255103', 0], ['35908151', 2], ['38214315', 3],
+               ['38209521', 0], ['38255115', 1], ['35764232', 1], ['38208911', 2], ['34204255', 0], ['38334806', 0]];
+const REPLY_FROM = ['38213037', '38255123', '38214325', '38208926', '38212143', '38338122'];
+const findSet = id => SETS.find(s => s.id === id);
+$('#friendIcon').style.backgroundImage = `url(${stk(findSet('38213040').s[1])})`;
+$('#palette').innerHTML = PICKS.map(([id, k]) => {
+  const s = findSet(id); return `<button data-id="${id}" data-k="${k}" aria-label="${esc(s.title)}のスタンプを送る"><img src="${stk(s.s[k])}" alt="" loading="lazy"></button>`;
+}).join('');
+const now = () => { const d = new Date(); return d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); };
+let replyTimer;
+function addMsg(me, src) {
+  const m = document.createElement('div');
+  m.className = 'msg' + (me ? ' me' : '');
+  m.innerHTML = `<img src="${src}" alt="スタンプ"><time>${me ? '既読<br>' : ''}${now()}</time>`;
+  const chat = $('#chat'); chat.appendChild(m);
+  while (chat.children.length > 14) chat.firstElementChild.remove();
+  chat.scrollTop = chat.scrollHeight;
+}
+document.querySelectorAll('#palette button').forEach(b => b.addEventListener('click', e => {
+  e.stopPropagation();
+  const s = findSet(b.dataset.id), src = stk(s.s[+b.dataset.k]);
+  addMsg(true, src);
+  const n = $('#now'); n.hidden = false;
+  n.querySelector('img').src = src; n.querySelector('b').textContent = s.title; n.querySelector('a').href = store(s.id);
+  n.querySelector('a').onclick = ev => { ev.preventDefault(); openSet(s.id); };
+  clearTimeout(replyTimer);
+  replyTimer = setTimeout(() => {
+    const r = findSet(REPLY_FROM[Math.floor(Math.random() * REPLY_FROM.length)]);
+    addMsg(false, stk(r.s[Math.floor(Math.random() * r.s.length)]));
+  }, 900);
+}));
+
+// ---- 図鑑 ----
+const state = { series: null, scene: null, word: null };
+const hay = s => s.title + ' ' + s.desc;
+$('#fSeries').insertAdjacentHTML('beforeend', [['', 'ぜんぶ', SETS.length], ...Object.entries(SERIES).map(([k, v]) => [k, v.label, SETS.filter(s => s.series === k).length])]
+  .map(([k, l, n]) => `<button class="chip" data-series="${k}" aria-pressed="false">${esc(l)}<i>${n}</i></button>`).join(''));
+$('#fScene').insertAdjacentHTML('beforeend', SCENES.map((sc, i) => `<button class="chip" data-scene="${i}" aria-pressed="false">${sc.label}<i>${SETS.filter(s => sc.re.test(hay(s))).length}</i></button>`).join(''));
+document.querySelectorAll('[data-series]').forEach(b => b.addEventListener('click', () => { state.series = b.dataset.series || null; state.word = null; render(); }));
+document.querySelectorAll('[data-scene]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.scene; state.scene = state.scene === i ? null : i; render(); }));
+
+function render() {
+  const list = SETS.filter(s => (!state.series || s.series === state.series) && (!state.word || state.word.test(s.title)) && (state.scene == null || SCENES[state.scene].re.test(hay(s))));
+  document.querySelectorAll('[data-series]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.series || null) === state.series && !state.word)));
+  document.querySelectorAll('[data-scene]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.scene === state.scene)));
+  $('#hit').textContent = list.length;
+  $('#grid').innerHTML = list.length ? list.map(s => {
+    const se = SERIES[s.series];
+    const peek = s.s.slice(0, 4).map(id => `<img src="${stk(id)}" alt="" loading="lazy">`).join('');
+    return `<button class="set" data-id="${s.id}" aria-label="${esc(s.title)}の詳細を見る">
+      <span class="tag" style="--tc:${se.color}">${esc(se.label)}</span>${NEW_IDS.has(s.id) ? '<span class="new">NEW!</span>' : ''}
+      <div class="thumb"><img src="${mainImg(s.id)}" alt="" loading="lazy"><div class="peek">${peek}</div></div>
+      <h3>${esc(s.title)}</h3><div class="meta"><span><b>${s.n}</b> 種類</span><span><b>¥190</b></span></div></button>`;
+  }).join('') : '<p class="empty">この組み合わせのスタンプは、まだありません。<br>ほかのシーンも見てみてください。</p>';
+  document.querySelectorAll('.set').forEach(el => {
+    el.addEventListener('pointerdown', () => el.classList.add('pressed'));
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => el.addEventListener(t, () => el.classList.remove('pressed')));
+    el.addEventListener('click', e => { bubbles(e.clientX || innerWidth / 2, e.clientY || innerHeight / 2, 7); setTimeout(() => openSet(el.dataset.id), 260); });
+  });
+}
+
+// ---- 詳細ダイアログ ----
+const dlg = $('#dlg');
+function openSet(id) {
+  const s = findSet(id); if (!s) return;
+  const se = SERIES[s.series];
+  $('#dlgImg').src = mainImg(s.id); $('#dlgImg').alt = s.title;
+  $('#dlgTag').textContent = se.label; $('#dlgTag').style.setProperty('--tc', se.color);
+  $('#dlgTitle').textContent = s.title;
+  $('#dlgDesc').textContent = s.desc;
+  $('#dlgMeta').innerHTML = `<span>💬 ${s.n}種類</span><span>🪙 ¥190</span>${NEW_IDS.has(s.id) ? '<span>✨ 新作</span>' : ''}`;
+  $('#dlgPrev').innerHTML = s.s.map(i => `<img src="${stk(i)}" alt="" loading="lazy">`).join('') + `<small>ほんの一部です。ぜんぶで${s.n}種類 → LINE STOREで全部見られます</small>`;
+  $('#dlgBuy').href = store(s.id); $('#dlgApp').href = app(s.id);
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
+}
+$('#dlgX').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+// ---- 最後のエリアにスタンプを散らす ----
+const rainIds = SETS.filter(s => s.series !== 'mini').flatMap(s => s.s.slice(0, 1));
+$('#rain').innerHTML = Array.from({ length: 14 }, (_, i) => {
+  const id = rainIds[(i * 7) % rainIds.length];
+  return `<img src="${stk(id)}" alt="" loading="lazy" style="left:${(i * 37) % 96}%;top:${(i * 53) % 88}%;rotate:${(i % 5 - 2) * 9}deg">`;
+}).join('');
+
+// ---- ぷにっと（押す→つぶれる、離す→ゼリーで戻る） ----
+document.querySelectorAll('.puni').forEach(el => {
+  const release = j => { if (!el.classList.contains('pressed')) return; el.classList.remove('pressed', 'jelly'); if (j) { void el.offsetWidth; el.classList.add('jelly'); } };
+  el.addEventListener('pointerdown', () => el.classList.add('pressed'));
+  el.addEventListener('pointerup', () => release(true));
+  el.addEventListener('pointercancel', () => release(false));
+  el.addEventListener('pointerleave', () => release(true));
+  el.addEventListener('animationend', e => { if (e.animationName === 'jelly') el.classList.remove('jelly'); });
+});
+addEventListener('click', e => { if (!e.target.closest('a,button,dialog')) bubbles(e.clientX, e.clientY); });
+
+// URL の #poto などで、最初から絞り込んで開けるように
+const h = location.hash.slice(1);
+if (SERIES[h]) state.series = h;
+render();
+</script>
+</body>
+</html>
